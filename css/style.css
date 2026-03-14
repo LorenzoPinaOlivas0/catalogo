@@ -1,0 +1,148 @@
+*{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 16px;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header{
+    width: 1366px;
+    height: 150px;
+    background-color: lightblue;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+header img {
+    position: absolute;
+    left: 20px;
+    width: 120px;
+    height: auto;
+}
+
+header h1 {
+    color: white;
+    text-align: center;
+    margin: 0;
+    font-size: 2.5em;
+}
+nav{
+    width: 1366px;
+    height: 50px;
+    background-color: lightcyan;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    overflow: hidden;
+    margin: 0 auto;
+}
+
+nav a{
+    font-family: "Bebas Neue", cursive;
+    color: black;
+    text-decoration: none;
+    padding: 15.25px 20px;
+    transition: .5s;
+    
+}
+
+nav a:hover{
+    background-color: darkgray;
+    border-radius: 10px;
+    color: aliceblue;
+    transform: scale(1.2);
+}
+
+main{
+    width: 1366px;
+    height: auto;
+    background-color: lightgray;
+    margin: 0 auto;
+}
+
+section{
+    height: auto;
+    background-color: gray;
+
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap:wrap;
+}
+
+.mascota{
+    width: 300px;
+    height: 300px;
+    background-color: lightgray;
+    margin: 5px;
+
+    position: relative;
+    overflow: hidden;
+}
+
+.mascota:first-child{
+    border: 2px solid black;
+}
+
+.mascota img {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+}
+
+.info{
+    width: 300px;
+    height: 300px;
+    background-color: white;
+    padding: 15px;
+    
+    position: absolute;
+    top: 250px;
+    transition: .8s;
+}
+
+.info:hover{
+    top: 20px;
+}
+
+h3,p,h4{
+    margin: 10px;
+} 
+
+footer{
+    width: 1366px;
+    height: 300px;
+    background-color: lightblue;
+    margin: 0 auto;
+    padding: 100px 20px 20px 20px;
+    text-align: center;
+}
+
+footer a{
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: #f0f8ff;
+    color: #333;
+    text-decoration: none;
+    border-radius: 8px;
+    margin: 8px;
+    font-weight: bold;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+}
+
+footer a:hover{
+    background-color: #4682b4;
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+footer p {
+    margin-top: 20px;
+    text-align: center;
+    font-style: italic;
+}
